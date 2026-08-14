@@ -90,12 +90,3 @@ Removing the last shared folder does not stop the HTTP service. The web page rem
 crShare is designed for trusted local networks. The current HTTP service does not provide user authentication or transport encryption. Anyone who can reach the sharing address may browse and download shared content, and may upload files where uploads are enabled.
 
 Only share folders you intend to expose, disable uploads when they are not needed, and stop sharing before joining an untrusted network.
-
-## Release packages
-
-Release archive names include the version from the project's `VERSION` file:
-
-- `crShare-linux-x64-v1.0.0.zip`
-- `crShare-win10-x64-v1.0.0.zip`
-
-Each release process also generates a SHA-256 checksum for verifying the archive.

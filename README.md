@@ -9,6 +9,10 @@
   Built with Chromium Views and powered by an isolated HTTP server process.
 </p>
 
+<p align="center">
+  <img src="./crshare-screenshot.png" width="960" alt="crShare desktop application and browser-based file sharing interface">
+</p>
+
 ## Overview
 
 crShare turns selected folders on your computer into a clean, browser-based file sharing space. Other devices on the same local network can browse folders, download files, and upload files without installing a client application.

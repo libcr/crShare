@@ -9,10 +9,6 @@
   Built with Chromium Views and powered by an isolated HTTP server process.
 </p>
 
-<p align="center">
-  <img src="./crshare-screenshot.png" width="960" alt="crShare desktop application and browser-based sharing interface">
-</p>
-
 ## Overview
 
 crShare turns selected folders into a clean browser-based sharing space. Other devices on the same local network can browse and transfer files using a modern web browser, without installing a client application.
@@ -20,6 +16,15 @@ crShare turns selected folders into a clean browser-based sharing space. Other d
 Quick Share adds topic-based real-time sharing for text, links, pasted images, and dropped files. The desktop application also provides access-code authentication, optional HTTPS, remembered-device management, and a searchable transfer history.
 
 Current version: **1.2.0** · Based on **Chromium 150**
+
+## Get crShare
+
+crShare is available from the [Microsoft Store](https://apps.microsoft.com/store/detail/9MWSSWF3H9LC?cid=DevShareMCLPCS).
+
+## Gallery
+<p align="center">
+  <img src="./crshare-screenshot.png" width="960" alt="crShare desktop application and browser-based sharing interface">
+</p>
 
 ## Features
 

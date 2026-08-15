@@ -153,12 +153,4 @@ The server also limits total and per-client connections, concurrent downloads, u
 The server process currently has process-level crash isolation but no operating-system sandbox because it must access arbitrary folders selected by the user. Only share intended folders, keep uploads disabled when unnecessary, use an access code and HTTPS on untrusted LANs, and stop sharing when finished.
 
 ## Building
-
-The Chromium target is `//crShare:crShare`. Add it to `root_extra_deps` when generating the output directory, then build it with `autoninja`:
-
-```bash
-autoninja -C out/debian crShare
-autoninja -C out/win10 crShare
-```
-
 The project is based on Chromium v150 and requires the corresponding Chromium source tree and toolchain.

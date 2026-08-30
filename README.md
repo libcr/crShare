@@ -1,11 +1,9 @@
 <p align="center">
-  <img src="./crShare.svg" width="112" height="112" alt="crShare application icon">
+  <img src="./crShare.svg" width="116" height="116" alt="crShare application icon">
 </p>
 
-<h1 align="center">crShare</h1>
-
 <p align="center">
-  A lightweight desktop application for sharing files, text, links, and images across a local network.<br>
+  crShare is a lightweight desktop application for sharing files, text, links, and images across a local network.<br>
   Built with Chromium Views and powered by an isolated HTTP server process.
 </p>
 

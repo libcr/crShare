@@ -13,7 +13,7 @@ crShare turns selected folders into a clean browser-based sharing space. Other d
 
 Quick Share adds topic-based real-time sharing for text, links, pasted images, and dropped files. The desktop application also provides access-code authentication, optional HTTPS, remembered-device management, and a searchable transfer history.
 
-Current version: **1.2.0** · Based on **Chromium 150**
+Based on **Chromium 150**
 
 ## Get crShare
 
